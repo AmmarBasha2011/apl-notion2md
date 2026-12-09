@@ -1,20 +1,20 @@
 {
-  "name": "notion2md",
-  "package": "notion2md",
-  "version": "1.0.0",
-  "title": "مكتبة notion2md — مكتبة notion2md للغة APL للغة APL",
-  "description": "مكتبة notion2md للغة APL. كلمات عربية للغة APL تلف حزمة notion2md.",
-  "entry": "notion2md_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "notion2md"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "notion2md"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-notion2md"
+ "name": "notion2md",
+ "package": "notion2md",
+ "version": "1.0.0",
+ "title": "مكتبة notion2md للغة APL",
+ "description": "مكتبة notion2md للغة APL. كلمات عربية للغة APL تلف حزمة notion2md.",
+ "entry": "notion2md_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "notion2md"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "notion2md"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-notion2md"
 }
