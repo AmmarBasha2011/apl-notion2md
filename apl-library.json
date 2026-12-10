@@ -3,7 +3,7 @@
  "package": "notion2md",
  "version": "1.0.0",
  "title": "مكتبة notion2md للغة APL",
- "description": "مكتبة notion2md للغة APL. كلمات عربية للغة APL تلف حزمة notion2md.",
+ "description": "تصدير صفحات Notion إلى Markdown بأسماء عربية: الكتل والنص الغني والواجهة.",
  "entry": "notion2md_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
