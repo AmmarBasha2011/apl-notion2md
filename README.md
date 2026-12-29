@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة notion2md للغة APL
 
 مكتبة notion2md للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `notion2md`.
